@@ -29,5 +29,3 @@ sent= sent[::-1][:-1] + chop  #reversing the sent list to start the chopayi in t
 #checking values
 print(sent)
 print(' '.join(sent))
-
-# New Section`
